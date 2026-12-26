@@ -43,6 +43,12 @@ Load [`workflows/compact_v1_api.json`](./workflows/compact_v1_api.json) for this
 
 ---
 
+## Version, usage, and documentation
+
+The source version is `2.0.0-compact`. This is a source-version statement, not confirmation that a Registry release is active or that security review is complete. Before recommending or installing a release, check its current [Registry status](https://registry.comfy.org/nodes/comfyui-mvnt). Any security update requires code review, Windows/live API validation, a successful publish receipt, and a separate Registry status check. This documentation update does not establish those outcomes.
+
+API generations use your mvntSTUDIO credit balance; API access and outputs depend on your plan. See [current plans and credits](https://mvnt.studio/credits), the [developer documentation](https://mvntinc.mintlify.app/docs), and the [Terms of Service](https://mvnt.studio/terms-of-service). The Terms distinguish personal, non-commercial Free-plan use from commercial usage rights under paid subscriptions. Do not assume that purchasing one-time credits settles commercial usage rights; check the applicable terms and confirm any unclear case with MVNT. You are responsible for rights to uploaded music and other third-party materials.
+
 ## Installation
 
 ### ComfyUI Manager (recommended)
@@ -127,7 +133,7 @@ If the viewer still fails, the node shows a GLB download / path fallback. The fi
 ## Links
 
 - 🌐 [Platform](https://mvnt.studio/platform)
-- 📖 [Docs](https://mvnt.studio/docs)
+- 📖 [Docs](https://mvntinc.mintlify.app/docs)
 - 🎮 [Unreal Dance Editor on FAB](https://www.fab.com/listings/fd957cfb-c5af-4b22-a195-334548feb80d)
 - 🗂 [Comfy Registry](https://registry.comfy.org/nodes/comfyui-mvnt)
 
